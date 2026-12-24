@@ -1,4 +1,4 @@
-##### Automated File Backup
+# Automated File Backup
 
 A Bash script that identifies files modified within the previous 24 hours, creates a compressed backup archive of these files and moves it to a specified destination directory.
 
